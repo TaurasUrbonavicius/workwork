@@ -1,0 +1,9 @@
+@import "../styles/globals.css";
+
+@layer base {
+  body {
+    @apply font-sans grid place-items-center relative m-0 bg-background text-foreground;
+    min-width: 320px;
+    min-height: 100vh;
+  }
+}
